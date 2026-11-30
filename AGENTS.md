@@ -271,7 +271,6 @@ public function store(RegisterRequest $request): RedirectResponse
   - `test: add coverage for UserRegisterService`
   - `docs: update AGENTS.md`
 - **PR は小さく**（理想: 300 行未満の diff）
-- Dependabot の minor/patch は自動マージ、major は手動レビュー
 
 ---
 

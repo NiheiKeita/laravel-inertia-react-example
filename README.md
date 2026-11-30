@@ -3,7 +3,6 @@
 [![unitTest](https://github.com/NiheiKeita/laravel-inertia-react-example/actions/workflows/unitTest.yml/badge.svg)](https://github.com/NiheiKeita/laravel-inertia-react-example/actions/workflows/unitTest.yml)
 [![CodeQL](https://github.com/NiheiKeita/laravel-inertia-react-example/actions/workflows/codeql.yml/badge.svg)](https://github.com/NiheiKeita/laravel-inertia-react-example/actions/workflows/codeql.yml)
 [![codecov](https://codecov.io/gh/NiheiKeita/laravel-inertia-react-example/branch/main/graph/badge.svg)](https://codecov.io/gh/NiheiKeita/laravel-inertia-react-example)
-[![Dependabot](https://img.shields.io/badge/Dependabot-enabled-025E8C?logo=dependabot)](./.github/dependabot.yml)
 [![PHP](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white)](https://www.php.net/)
 [![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)](https://laravel.com/)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)](https://react.dev/)
@@ -81,7 +80,6 @@ npm run test-storybook           # Storybook テスト
 
 ## 🤖 自動化
 
-- **Dependabot**: 毎週月曜 9:00 (JST) に npm / Composer / Docker / Actions を自動チェック → minor/patch は自動マージ
 - **CI (unitTest)**: PR と main push で 3並列ジョブ（backend / frontend / storybook）を実行
 - **Codecov**: PR に PHP / React それぞれのカバレッジコメントを自動投稿（目標: backend 80%+ / frontend 70%+）
 - **CodeQL**: JavaScript / TypeScript のセキュリティスキャン
