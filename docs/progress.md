@@ -6,7 +6,7 @@ Goal: bring this template repo's tooling (deps, CI, Wayfinder, zod, docs) up to 
 
 - [x] 0. Cherry-pick PR #191 commits (CORS fix + laravel/boost) - done at branch creation (see log)
 - [x] 1. Dependencies: npm + composer latest within current majors, remove unused deps
-- [ ] 2. Repo hygiene: ignore junk files, remove dependabot-auto-merge workflow, Codecov
+- [x] 2. Repo hygiene: ignore junk files, remove dependabot-auto-merge workflow, Codecov
 - [ ] 3. Replace Ziggy `route()` with Laravel Wayfinder
 - [ ] 4. Client-side form validation with zod
 - [ ] 5. CI: php-lint / php-test split, pinned actions + actions.lock, coverage PR comment, Playwright without apt
@@ -38,3 +38,4 @@ Goal: bring this template repo's tooling (deps, CI, Wayfinder, zod, docs) up to 
 
 - 2026-12-11: branch created from origin/main; cherry-picked PR #191 commits (fdb8d69 CORS, 980abb1 laravel/boost).
 - 2026-12-11: item 1 done: npm/composer deps updated within current majors, unused deps removed.
+- 2026-12-11: item 2 done: junk files were already untracked on main; extended .gitignore (coverage, storybook-static, vitest reports). dependabot-auto-merge.yml already removed on main. Codecov removal is done in item 5.

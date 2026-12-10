@@ -19,3 +19,11 @@ yarn-error.log
 /.vscode
 
 *storybook.log
+
+/coverage
+/storybook-static
+.vitest-reports/
+__screenshots__/
+debug-storybook.log
+.env.staging
+docker-compose.override.yml

@@ -21,3 +21,11 @@ yarn-error.log
 *storybook.log
 src/coverage
 .DS_Store
+
+# Vitest / Storybook の生成物
+/src/coverage
+/src/storybook-static
+.vitest-reports/
+__screenshots__/
+debug-storybook.log
+.phpunit.result.cache
