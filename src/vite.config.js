@@ -16,9 +16,6 @@ export default defineConfig({
     refresh: true
   }), react(), tailwindcss()],
   publicDir: 'msw',
-  optimizeDeps: {
-    include: ['react-slick'],
-  },
   test: {
     coverage: {
       provider: 'v8',
